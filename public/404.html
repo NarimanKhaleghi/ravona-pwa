@@ -1,1 +1,8 @@
-<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=/" /><script>location.replace('/'+location.search+location.hash)</script></head><body></body></html>
+<!doctype html><html><head><meta charset="utf-8"><script>
+(function(){
+  var base = '/ravona-pwa/';
+  // If served on custom domain, base becomes '/'
+  if (location.hostname !== 'narimankhaleghi.github.io') base = '/';
+  location.replace(base + location.search + location.hash);
+})();
+</script></head><body></body></html>

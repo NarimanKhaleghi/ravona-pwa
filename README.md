@@ -25,6 +25,7 @@ Workflow آماده در `.github/workflows/deploy.yml` قرار دارد. بع�
 - فایل `public/CNAME` را با دامنه موردنظر بسازید (مثلاً `app.example.com`) و push کنید.
 - در DNS یک رکورد `CNAME` به `<username>.github.io` (یا A recordهای GitHub Pages) ثبت کنید.
 - در Settings → Pages دامنه را تایید/فعال کنید.
+- برای دامنه سفارشی، متغیر محیطی build را `BASE_PATH=/` تنظیم کنید (در workflow یا هنگام build). پیش‌فرض فعلی برای GitHub Project Pages برابر `/ravona-pwa/` است.
 
 ## نکته فنی
 
